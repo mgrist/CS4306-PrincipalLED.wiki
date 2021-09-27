@@ -8,8 +8,8 @@
 - [Iteration 4: Design](https://github.com/mgrist/CS4306-PrincipalLED/wiki/Iteration-4:-Design)
 
 ### Team Members
-- Matthew Grist
+- Matthew Grist - https://github.com/mgrist
 - Khalil Brown
-- Jamar Washington
+- Jamar Washington - https://github.com/JWashington15
 
 ### User Manual
