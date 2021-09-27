@@ -9,7 +9,7 @@
 
 ### Team Members
 - Matthew Grist - https://github.com/mgrist
-- Khalil Brown
+- Khalil Brown - https://github.com/Khalil-Brown
 - Jamar Washington - https://github.com/JWashington15
 
 ### User Manual
