@@ -1,7 +1,7 @@
 ## Product Title
 
 ### Team Info
-- **Team name:** none
+- **Team name:** Team
 - **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington
 
 ### Vision Statement
