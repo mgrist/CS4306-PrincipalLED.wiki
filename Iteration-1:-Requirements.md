@@ -1,7 +1,7 @@
 ## Principal LED Software
 
 ### Team Info
-- **Team name:** YeetCode
+- **Team name:** wut
 - **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington
 
 ### Vision Statement
