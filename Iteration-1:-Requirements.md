@@ -16,7 +16,7 @@ This is a web application for the Principal LED company that uses a web app fram
 ### Key Use Cases
 
 ### Architecture
-- The database will be implemented with MySQL
+- The database will be implemented with MySQL using MySQL Workbench
 - Web application will use HTML, CSS, JavaScript, and NODE.js
 - More JavaScript libraries to be added
 
