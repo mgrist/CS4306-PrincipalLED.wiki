@@ -13,3 +13,4 @@
 - Jamar Washington - https://github.com/JWashington15
 
 ### User Manual
+- Click [here](https://github.com/mgrist/CS4306-PrincipalLED/wiki/User-Manual) to view the user manual.
