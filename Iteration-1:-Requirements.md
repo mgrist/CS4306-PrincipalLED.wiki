@@ -1,7 +1,7 @@
 ## Principal LED Software
 
 ### Team Info
-- **Team name:** Khajam
+- **Team name:** Khajamatt
 - **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington
 
 ### Vision Statement
