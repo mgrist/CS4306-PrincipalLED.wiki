@@ -1,11 +1,11 @@
 ## Principal LED Software
 
 ### Team Info
-- **Team name:** wat
+- **Team name:** Khajam
 - **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington
 
 ### Vision Statement
-This is a web application for the Principal LED company that uses a web app framework to get excel reports out of a database that keeps track of employee, process, and company activities. They currently have a digital recording system for employers and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. They want to make the system into a complete cycle application.
+This is a web application for the Principal LED company that uses a web app framework to get excel reports out of a database that keeps track of employee, process, and company activities. They currently have a digital recording system for employers and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. They want to redesign the system into a complete cycle application, removing the need for Excel.
 
 ### Feature List
 
@@ -16,6 +16,9 @@ This is a web application for the Principal LED company that uses a web app fram
 ### Key Use Cases
 
 ### Architecture
+- The database will be implemented with MySQL
+- Web application will use HTML, CSS, JavaScript, and NODE.js
+- More JavaScript libraries to be added
 
 
 
