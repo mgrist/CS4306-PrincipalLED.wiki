@@ -1,5 +1,6 @@
 ## Principal LED Software wiki
 ### Description
+This is a web application for the Principal LED (LED light manufacturing) company that uses a web app framework to get excel reports out of a database that keeps track of employee, process, and company activities. They currently have a digital recording system for employers and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. They want to redesign the system into a complete cycle application, removing the need for Excel. The stack that they used was the LAMP (Linux, Apache, MySQL, PHP) stack, with Laravel as their framework of PHP. 
 
 ### Iterations
 - [Iteration 1: Requirements](https://github.com/mgrist/CS4306-PrincipalLED/wiki/Iteration-1:-Requirements)
