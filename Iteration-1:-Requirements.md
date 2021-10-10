@@ -8,6 +8,11 @@
 As stated on the wiki home page, they currently have a digital recording system for employee and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. They want to redesign the system into a complete cycle application, removing the need for Excel. Our goal for this software is to restructure, simplify, and clean up the program. Currently, for a web application that consists of only 5 landing pages, there are 14,000 code files and the directory takes up more than 200 MB of storage.
 
 ### Feature List
+- View all work orders (old and new) and add new orders.
+- Manage the settings for products, stages, and defect reasons. The settings allow adding, modifying, or removing products and possible product defects.
+- Export all data within a certain timeframe (24 hours, month, quarter, etc.).
+- Display work order process and employee productivity graphs and charts for every stage of the process (smart mount technology, soldering, injection molding, taping, packaging).
+- Display work order competition table for the whole month, showing what and how much was produced for that month.
 
 ### UML Case Design Diagram
 ![Use Case Diagram](https://i.gyazo.com/21666bee110d827a622c8ca187082c51.png)
