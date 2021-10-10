@@ -16,10 +16,10 @@ As stated on the wiki home page, they currently have a digital recording system 
 
 ### Key Use Cases
 
-### Architecture
-- The database will be implemented with MySQL using MySQL Workbench
+### Architecture (MERN Stack)
+- The database will be implemented with MongoDB
 - Web application will use HTML, CSS, JavaScript
-- React.js or Vue.js will be used for the frontend to create a responsive and easy UI design
+- React.js will be used for the frontend to create a responsive and easy UI design
 - Node.js will be used to communicate with the server and MySQL database
 - To display graphs and charts, we will use the Chart.js library
 
