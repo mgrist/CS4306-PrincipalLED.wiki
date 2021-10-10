@@ -22,7 +22,7 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### Key Use Cases
 
 ### Architecture (MERN Stack)
-- The database will be implemented with MongoDB
+- MongoDB will be implemented as the database where all company data is stored.
 - Express js to work with node and useful provide features (such as routing) 
 - React js will be used for the frontend to create a responsive and easy UI design
 - Node js will be used as the backend to communicate with the server and database
