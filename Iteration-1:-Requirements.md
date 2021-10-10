@@ -23,9 +23,9 @@ As stated on the wiki home page, they currently have a digital recording system 
 
 ### Architecture (MERN Stack)
 - The database will be implemented with MongoDB
-- Web application will use HTML, CSS, JavaScript
-- React.js will be used for the frontend to create a responsive and easy UI design
-- Node.js will be used to communicate with the server and database
+- Express js to work with node and useful provide features (such as routing) 
+- React js will be used for the frontend to create a responsive and easy UI design
+- Node js will be used as the backend to communicate with the server and database
 - To display graphs and charts, we will use the Chart.js library
 
 
