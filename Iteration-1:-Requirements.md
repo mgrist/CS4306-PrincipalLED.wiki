@@ -10,7 +10,7 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### Feature List
 - View all work orders (old and new), modify existing orders, and add new orders.
 - Manage the settings for products, stages, and defect reasons. The settings allow adding, modifying, or removing products and possible product defects.
-- Export all data within a certain timeframe (24 hours, month, quarter, etc.).
+- Export all production data within a certain timeframe (24 hours, month, quarter, etc.).
 - Display work order process and employee productivity graphs and charts for every stage of the process (smart mount technology, soldering, injection molding, taping, packaging).
 - Display work order competition table for the whole month, showing what and how much was produced for that month.
 
