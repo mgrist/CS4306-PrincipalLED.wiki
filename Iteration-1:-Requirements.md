@@ -10,7 +10,7 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### Feature List
 
 ### UML Case Design Diagram
-![Use Case Diagram](D:\Documents\_Classes\Software Engineering\Project\UseCase-Diagram.png)
+![Use Case Diagram](https://i.gyazo.com/21666bee110d827a622c8ca187082c51.png)
 
 ### UI Sketches
 
