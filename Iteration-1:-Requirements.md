@@ -18,6 +18,9 @@ As stated on the wiki home page, they currently have a digital recording system 
 ![Use Case Diagram](https://i.gyazo.com/21666bee110d827a622c8ca187082c51.png)
 
 ### UI Sketches
+View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbWWmd2/Principal-LED?node-id=0%3A1).
+![UI sketches](https://i.gyazo.com/e65b6ee6c87c93531283f517a41d02f8.png)
+
 
 ### Key Use Cases
 - Team leaders will input their data for the day from their departments.
@@ -27,9 +30,9 @@ As stated on the wiki home page, they currently have a digital recording system 
 
 ### Architecture (MERN Stack)
 - MongoDB will be implemented as the database where all company data is stored.
-- Express js to work with node and useful provide features (such as routing) 
-- React js will be used for the frontend to create a responsive and easy UI design
-- Node js will be used as the backend to communicate with the server and database
+- Express.js to work with node and useful provide features (such as routing) 
+- React.js will be used for the frontend to create a responsive and easy UI design
+- Node.js will be used as the backend to communicate with the server and database
 - To display graphs and charts, we will use the Chart.js library
 
 
