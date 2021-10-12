@@ -23,6 +23,7 @@ As stated on the wiki home page, they currently have a digital recording system 
 - Team leaders will input their data for the day from their departments.
 - Data will be adapted into graphs split between daily, weekly monthly regarding each different metric.
 - Graphs will be pulled by Senior Engineer and distributed during meetings with team leads and their teams. 
+- Customer requested a simple, data-centric system. 
 
 ### Architecture (MERN Stack)
 - MongoDB will be implemented as the database where all company data is stored.
