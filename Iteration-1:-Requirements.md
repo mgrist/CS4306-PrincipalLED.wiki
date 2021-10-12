@@ -20,6 +20,9 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### UI Sketches
 
 ### Key Use Cases
+- Team leaders will input their data for the day from their departments.
+- Data will be adapted into graphs split between daily, weekly monthly regarding each different metric.
+- Graphs will be pulled by Senior Engineer and distributed during meetings with team leads and their teams. 
 
 ### Architecture (MERN Stack)
 - MongoDB will be implemented as the database where all company data is stored.
