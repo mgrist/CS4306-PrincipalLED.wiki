@@ -14,12 +14,15 @@ As stated on the wiki home page, they currently have a digital recording system 
 - Display work order process and employee productivity graphs and charts for every stage of the process (smart mount technology, soldering, injection molding, taping, packaging).
 - Display work order competition table for the whole month, showing what and how much was produced for that month.
 
+
 ### UML Case Design Diagram
 ![Use Case Diagram](https://i.gyazo.com/21666bee110d827a622c8ca187082c51.png)
 
+
 ### UI Sketches
 View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbWWmd2/Principal-LED?node-id=0%3A1).
-![UI sketches](https://i.gyazo.com/e65b6ee6c87c93531283f517a41d02f8.png)
+
+![UI sketches](https://i.gyazo.com/2abcf1d16d07aa4cb06be50525966d1d.png)
 
 
 ### Key Use Cases
