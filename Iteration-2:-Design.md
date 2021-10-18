@@ -31,9 +31,13 @@ View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbW
 - Graphs will be pulled by Senior Engineer and distributed during meetings with team leads and their teams. 
 - Customer requested a simple, data-centric system. 
 
+### Sequence Diagram
+
 ### Architecture (MERN Stack)
 - MongoDB will be implemented as the database where all company data is stored.
 - Express.js to work with node and useful provide features (such as routing) 
 - React.js will be used for the frontend to create a responsive and easy UI design
 - Node.js will be used as the backend to communicate with the server and database
 - To display graphs and charts, we will use the Chart.js library
+
+### UML Class Diagram
