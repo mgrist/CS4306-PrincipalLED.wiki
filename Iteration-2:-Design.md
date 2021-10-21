@@ -39,5 +39,3 @@ View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbW
 - React.js will be used for the frontend to create a responsive and easy UI design
 - Node.js will be used as the backend to communicate with the server and database
 - To display graphs and charts, we will use the Chart.js library
-
-### UML Class Diagram
