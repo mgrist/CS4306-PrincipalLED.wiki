@@ -10,9 +10,10 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### Feature List
 - View all work orders (old and new), modify existing orders, and add new orders.
 - Manage the settings for products, stages, and defect reasons. The settings allow adding, modifying, or removing products and possible product defects.
-- Export all production data within a certain timeframe (24 hours, month, quarter, etc.).
+- Report all production data within a certain timeframe (24 hours, month, quarter, etc.).
 - Display work order process and employee productivity graphs and charts for every stage of the process (smart mount technology, soldering, injection molding, taping, packaging).
 - Display work order competition table for the whole month, showing what and how much was produced for that month.
+- Easily print graphs and tables for the desired stages and products, or save as a PDF.
 
 
 ### UML Case Design Diagram
@@ -39,3 +40,6 @@ View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbW
 - React.js will be used for the frontend to create a responsive and easy UI design
 - Node.js will be used as the backend to communicate with the server and database
 - To display graphs and charts, we will use the Chart.js library
+
+### UML Class Diagram
+![Class Diagram](https://i.gyazo.com/b7512863d95cc950c98fa1c3600ebd65.png)
