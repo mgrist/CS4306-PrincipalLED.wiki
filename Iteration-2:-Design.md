@@ -23,9 +23,9 @@ As stated on the wiki home page, they currently have a digital recording system 
 ### UI Sketches
 View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbWWmd2/Principal-LED?node-id=0%3A1).
 
-![Display Graphs](https://i.gyazo.com/d0f13b083576fa464a4a6cabc2e3acd5.png)
+![Display Graphs](https://i.gyazo.com/71645cb4658f69b5f328c14fff367098.png)
 
-![Report Page](https://i.gyazo.com/f8e1fd4a89429b155d210ab515b7b6a6.png)
+![Report Page](https://i.gyazo.com/a30d078fe39b6a0a5c73d36c60a22c7e.png)
 
 
 ### Key Use Cases
