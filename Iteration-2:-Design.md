@@ -35,6 +35,9 @@ View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbW
 - Customer requested a simple, data-centric system. 
 
 ### Sequence Diagram
+The sequence of viewing a data report.
+
+![Sequence Diagram](https://i.gyazo.com/27849d871881469b8329390d46c11b0c.png)
 
 ### Architecture (MERN Stack)
 - MongoDB will be implemented as the database where all company data is stored.
