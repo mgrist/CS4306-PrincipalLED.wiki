@@ -17,7 +17,7 @@ As stated on the wiki home page, they currently have a digital recording system 
 
 
 ### UML Case Design Diagram
-![Use Case Diagram](https://i.gyazo.com/bb616661dc7b93ce6a73bb8f6c17bca2.png)
+![Use Case Diagram](https://i.gyazo.com/5d349a583e6780b7416224a1da571519.png)
 
 
 ### UI Sketches
