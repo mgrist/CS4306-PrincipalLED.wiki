@@ -44,7 +44,7 @@ The sequence of viewing a data report.
 - Express.js to work with node and useful provide features (such as routing) 
 - React.js will be used for the frontend to create a responsive and easy UI design
 - Node.js will be used as the backend to communicate with the server and database
-- To display graphs and charts, we will use the Chart.js library
+- Chart.js library will be used to display graphs and charts
 
 ### UML Class Diagram
 ![Class Diagram](https://i.gyazo.com/b7512863d95cc950c98fa1c3600ebd65.png)
