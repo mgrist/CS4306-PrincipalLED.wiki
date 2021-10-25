@@ -29,9 +29,9 @@ View all of the [UI sketches here](https://www.figma.com/file/xEMzBSpwO6ELWBxsbW
 
 
 ### Key Use Cases
-- Team leaders will input their data for the day from their departments.
-- Data will be adapted into graphs split between daily, weekly monthly regarding each different metric.
-- Graphs will be pulled by Senior Engineer and distributed during meetings with team leads and their teams. 
+- At the end of the workday, team leaders will input their data for the day from their departments into the work orders home page, using the plus button. Data will be adapted into graphs based on the time frame and products selected. Graphs will be pulled by Senior Engineer, printed, and distributed during meetings with team leads and their teams.
+- When new products are in stock or new product defects are encountered, the team lead or senior engineer will add these through the settings tab. If a new product defect arises, going to the settings tab, then defects, and clicking the plus button will add a new defect and trashcan to delete a defect. The process for adding and deleting products is exactly the same as defects.
+- Adding a new work order, navigate to the work orders home page and click the plus button, fill out the form and press save. To edit an existing work order (e.g. to add defects or completions), simply click on the work order number and input the desired data into the form.
 - Customer requested a simple, data-centric system. 
 
 ### Sequence Diagram
