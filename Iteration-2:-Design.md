@@ -2,7 +2,7 @@
 
 ### Team Info
 - **Team name:** Khajam
-- **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington
+- **Team Members:** Matthew Grist, Khalil Brown, Jamar Washington, Junseok Oh
 
 ### Vision Statement
 As stated on the wiki home page, they currently have a digital recording system for employee and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. They want to redesign the system into a complete cycle application, removing the need for Excel. Our goal for this software is to restructure, simplify, and clean up the program. Currently, for a web application that consists of only 5 landing pages, there are 14,000 code files and the directory takes up more than 200 MB of storage. The plan is to restart the web app from scratch using the MERN stack instead of the LAMP stack.
