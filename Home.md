@@ -12,7 +12,7 @@ This is a web application for the Principal LED (LED light manufacturing) compan
 - Matthew Grist - https://github.com/mgrist
 - Khalil Brown - https://github.com/Khalil-Brown
 - Jamar Washington - https://github.com/JWashington15
-- Junseok Oh - https://github.com/JulyJun
+- ByeongJun Park - https://github.com/JulyJun
 
 ### User Manual
 - Click [here](https://github.com/mgrist/CS4306-PrincipalLED/wiki/User-Manual) to view the user manual.
