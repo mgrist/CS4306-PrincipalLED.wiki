@@ -3,3 +3,4 @@ This web application was developed and tested using the Ubuntu Server 20.04.3 LT
 
 ### Guide for using Github CLI
 https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu/
+https://www.geeksforgeeks.org/how-to-install-configure-and-use-git-on-ubuntu/
