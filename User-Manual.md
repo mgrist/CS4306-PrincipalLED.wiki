@@ -1,7 +1,51 @@
-### Prerequisites
-This web application was developed and tested using the Ubuntu Server 20.04.3 LTS (ARM64) operating system. All of the commands listed below should work for most Linux systems, but a 64-bit system is required for the application to run properly.
+# User Manual
+This web application was developed and tested using the Ubuntu Server 20.04.3 LTS (ARM64) operating system. 32 bit systems may run into issues when installing or running some of the packages below.
 
-### Guides for using GitHub CLI
-https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu/
+## Needed Software Packages
+To run this application after cloning the repository, you will need to install Node.js and npm (Node Package Manager).<br>
+### Node.js & NPM Install
+Node.js and npm will be responsible for running the web and database server and installing the necessary package dependencies. This method installs Node.js using the nvm or Node Version Manager. Nvm will allow you to install any version of Node that you want. In this case, we will install the most recent LTS or long-term support version.
+* **Linux:**<br>
+```
+sudo apt update
 
+#gets the most recent version of the installation script, remove the ' |bash' to inspect code
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+
+#after installing script on user account, source it to your .bashrc
+source ~/.bashrc
+
+#installs most recent lts version of node
+#can also use nvm install with direct version like 'nvm install v14.10.0'
+nvm install lts/fermium
+
+#install npm after node and nvm are done
+sudo apt install npm
+
+#USEFUL COMMANDS:
+#show all versions of Node already installed
+nvm list
+
+#show all available versions of Node than can be installed
+nvm list-remote
+
+#switch Node versions
+nvm use v14.10.0
+
+#check current node version in use
+node -v
+```
+
+* **Windows:**<br>
+
+1. Download Node.js installer at [the Node.js website](https://nodejs.org/en/download/). I would recommend downloading the LTS version.
+
+2. Run the downloaded software and continue through the set-up wizard. Leave all of the options as default, unless you specifically want something changed. Then click 'install'.
+
+3. Open a new PowerShell window as administrator and verify that node was installed successfully by running `node -v` and `npm -v`. These should show the versions of node and npm.
+
+4. To install a newer version of node, repeat the same process, run the install wizard and overwrite over the old node version.
+
+## Guides for using GitHub CLI
+https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu/<br>
 https://www.geeksforgeeks.org/how-to-install-configure-and-use-git-on-ubuntu/
