@@ -48,7 +48,7 @@ node -v
 
 ## Troubleshoot
 If you get the "_Failed to load config_" error when compiling the client-side then edit the `client/package.json` file and delete the following block of code.<br>
-![Error-msg](https://i.gyazo.com/e58fdc196ee390039795c89121b1063a.png)<br>
+![Error-msg](https://i.gyazo.com/aa5b2d2f5fc97bc125fec56a6849e981.png)<br>
 ![Code-block](https://i.gyazo.com/18d5985377e2c6fd0d1d405d1c50781d.png)
 
 ## Guides for using GitHub CLI
