@@ -47,7 +47,7 @@ node -v
 4. To install a newer version of node, repeat the same process, run the install wizard and overwrite over the old node version.
 
 ## Troubleshoot
-If you get the "_Failed to load config_" error when compiling the client-side then edit the `client/package.json` file and delete the following block of code.
+If you get the "_Failed to load config_" error when compiling the client-side then edit the `client/package.json` file and delete the following block of code.<br>
 ![Error-msg](https://i.gyazo.com/e58fdc196ee390039795c89121b1063a.png)<br>
 ![Code-block](https://i.gyazo.com/18d5985377e2c6fd0d1d405d1c50781d.png)
 
