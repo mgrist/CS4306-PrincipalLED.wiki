@@ -1,7 +1,4 @@
-## Principal LED Software
-
-### Requirements Analysis Document (RAD)
-***
+## Requirements Analysis Document (RAD)
 
 1. Introduction
     1. Purpose of the system
