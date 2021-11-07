@@ -44,7 +44,17 @@ node -v
 
 3. Open a new PowerShell window as administrator and verify that node was installed successfully by running `node -v` and `npm -v`. These should show the versions of node and npm.
 
-4. To install a newer version of node, repeat the same process, run the install wizard and overwrite over the old node version.
+4. To install a newer version of node, repeat the same process, run the install wizard and overwrite over the old node version.<br>
+
+## Running the Application
+After installing Node.js and npm successfully, open a console window (if you're on Windows use PowerShell) in the directory of the cloned GitHub repository. Here, we will execute a few commands to get everything set up.
+1. First, change to the 'client' directory and run the ```npm install``` command to install all of the necessary dependencies that are listed in the package.json file.
+
+2. Next, change to the 'server' directory and run the same ```npm install``` command to install the back-end dependencies.
+
+3. After installing the dependencies, you will need to have two terminal windows to run the back-end server and the front-end web server. You can run only the front-end server, but the data will not be accurate as the back-end cannot pull the data from the database. To start the servers, have one terminal opened in the 'client' directory and one in the 'server' directory. In both terminals, run the ```npm start``` command. You should then receive a message like the one shown below.
+
+![npm-msg](https://i.gyazo.com/40b2a298a5dba340edb3f1a05e21ac1d.png)
 
 ## Troubleshoot
 If you get the "_Failed to load config_" error when compiling the client-side then edit the `client/package.json` file and delete the following block of code.<br>
