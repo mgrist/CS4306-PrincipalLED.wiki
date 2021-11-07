@@ -1,29 +1,44 @@
-## Requirements Analysis Document (RAD)
+# Requirements Analysis Document (RAD)
 
-1. Introduction
-    1. Purpose of the system
-    2. Scope of the system
-    3. Objectives and success criteria of the project
-    4. Definitions, acronyms, and abbreviations
-    5. References
-    6. Overview
-2. Current system
-3. Proposed system
-    1. Overview
-    2. Functional requirements
-    3. Non-functional requirements
-        1. Usability
-        2. Reliability
-        3. Performance
-        4. Supportability
-        5. Implementation
-        6. Interface
-        7. Packaging
-        8. Legal
-    4. System models
-        1. Scenarios
-        2. Use case model
-        3. Object model
-        4. Dynamic model
-        5. User interface—navigational paths and screen mock-ups
-4. Glossary
+## Introduction
+**Purpose of the system**<br>
+This website is for Principal LED who is a company that manufactures LED lights. They need a web application that keeps track of work orders, employee and stage productivity, and produces company data reports. For each work order, the app will need to keep track of the number of units completed, the defects encountered, the current stage of the process, and the operator's name responsible for completing units or defects. They will then use the data from the work orders to produce daily, weekly, and monthly reports to determine which employees or stages need to produce more and where their shortcomings occur. This will allow them to set production goals and provide them an estimate to how much they lost to defective equipment.<br> 
+
+**Scope of the system**<br>
+blank<br>
+
+**Objectives and success criteria of the project**<br>
+blank<br>
+
+**Definitions, acronyms, and abbreviations**<br>
+<ins>SMT</ins> - Smart Mount Technology<br>
+<ins>RS</ins> - Robotic Soldering<br>
+<ins>LIM</ins> - Lense and Injection Molding <br>
+<ins>Defect</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
+<ins>Unit</ins> - Used to represent the amount of LED lights produced.<br>
+
+**Overview**
+## Current system
+
+## Proposed system
+**Overview**<br>
+
+**Functional requirements**<br>
+
+**Non-functional requirements**<br>
+* Usability
+* Reliability
+* Performance
+* Supportability
+* Implementation
+* Interface
+* Packaging
+* Legal<br>
+
+**System models**<br>
+* Scenarios
+* Use case model
+* Object model
+* Dynamic model
+* User interface—navigational paths and screen mock-ups
+## Glossary
