@@ -32,11 +32,14 @@ Principal LED currently has a digital recording system for employers and process
 * Usability
 * Reliability
 * Performance
-* Supportability
+* Supportability<br>
+This website will only support and run in the following conditions: accessing company private server.
+(Jun Edited plz check this and confirm to remove these comments)
 * Implementation
 * Interface
 * Packaging
 * Legal<br>
+(Jun Edited plz check this and confirm to remove these comments)Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### System models<br>
 * Scenarios
