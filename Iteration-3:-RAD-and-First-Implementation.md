@@ -8,7 +8,9 @@ This website is for Principal LED who is a company that manufactures LED lights.
 blank<br>
 
 ### iii. Objectives and success criteria of the project<br>
-blank<br>
+The website will be fully functional and linked correctly to the rebuilt database.
+The project will complete its purpose by increasing productivity of the entire jobsite by offering the Senior Engineer accurate, reliable reports on the various metrics of the business. We will also provide an easier method of building the database for long lasting service and ease of updating any sections of it. 
+This project will also be considered a success if the team leaders can easily input their daily metrics into the system, and it be accurately recorded into the database. 
 
 ### iv. Definitions, acronyms, and abbreviations<br>
 <ins>SMT</ins> - Smart Mount Technology<br>
