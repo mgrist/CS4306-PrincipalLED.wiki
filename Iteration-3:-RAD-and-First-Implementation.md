@@ -8,9 +8,9 @@ This website is for Principal LED who is a company that manufactures LED lights.
 blank<br>
 
 ### iii. Objectives and success criteria of the project<br>
-The website will be fully functional and linked correctly to the rebuilt database.
-The project will complete its purpose by increasing the productivity of the entire job site by offering the Senior Engineer accurate, reliable reports on the various metrics of the business. We will also provide an easier method of building the database for long-lasting service and ease of updating any sections of it. 
-This project will also be considered a success if the team leaders can easily input their daily metrics into the system, and be accurately recorded into the database. 
+* The website will be fully functional and linked correctly to the rebuilt database.
+* The project will complete its purpose by increasing the productivity of the entire job site by offering the Senior Engineer accurate, reliable reports on the various metrics of the business. We will also provide an easier method of building the database for long-lasting service and ease of updating any sections of it. 
+* This project will also be considered a success if the team leaders can easily input their daily metrics into the system, and be accurately recorded into the database. 
 
 ### iv. Definitions, acronyms, and abbreviations<br>
 <ins>SMT</ins> - Smart Mount Technology<br>
@@ -32,14 +32,18 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 ### i. Overview<br>
 
 ### ii. Functional requirements<br>
+* Senior Engineer will be able to pull accurate graphs of the individual sections, products, and work orders for the date range(s) they choose. 
+* Senior Engineer will be able to create target goals and predictions of product completions based on aggregated data from the team leads that is entered daily. 
+* Team leader(s) will be able to easily add in their metrics at the end of each shift directly into the application, being saved locally to the database.
+* Team leader(s) will have access to a list of reports for their sections, showing the workflow and employee metrics. They will also have access to view open work orders and see what products they still need to work on. 
 
 ### iii. Non-functional requirements<br>
 * **Usability** - Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
 * **Reliability** - Data can be easily saved in the database, and also it can be editable with editing history.
 * **Performance** - Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
 * **Supportability** - This website will only support and run in the following conditions: accessing the company's private server.
-* **Implementation**
-* **Interface**
+* **Implementation** - Software will be implemented to work on the local network of the business, accessing data from the database stored locally on a Raspberry Pi.
+* **Interface** - The interface will remain the same as the current iteration of the project being used by the business, the only changes will be to how the graphs are displayed in the interface rather than exported to an Excel sheet.
 * **Legal** - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### iv. System models<br>
