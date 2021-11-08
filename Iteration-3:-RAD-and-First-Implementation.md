@@ -47,10 +47,13 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 * **Legal** - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### iv. System models<br>
-* **Scenarios**
-* **Use case model**
-* **Object model**
-* **Dynamic model**
-* **User interface** - navigational paths and screen mock-ups
+#### Scenarios
+#### Use case model
+#### Object model
+#### Dynamic model
+#### User interface<br>
+![wo-table](https://i.gyazo.com/05334f2af6d6d9fa0cb8540ad5ec60da.png)
+![report-page](https://i.gyazo.com/c8363064e4de87f908d56736c65c29a4.png)
+![graph-page](https://i.gyazo.com/723862f2cbd049c84fbd94a85a17a3a7.png)
 
 ## 4. Glossary
