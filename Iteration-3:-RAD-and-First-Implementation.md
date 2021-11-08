@@ -22,7 +22,7 @@ This project will also be considered a success if the team leaders can easily in
 ### v. Overview<br>
 
 ## 2. Current system<br>
-### i Overview<br>
+### i. Overview<br>
 Principal LED currently has a digital recording system for employers and process productivity. Part of the system is database and web-based, and part of it is Excel-based for reporting. The web-based portion of the system is using the LAMP stack and runs on a Linux server. The website and database are hosted on the server and the computers on the shop floor run the local web app. The website does not connect to the internet and runs only through their local network.
 
 ## 3. Proposed system
@@ -31,19 +31,14 @@ Principal LED currently has a digital recording system for employers and process
 ### ii. Functional requirements<br>
 
 ### iii. Non-functional requirements<br>
-#### a. Usability<br>
-Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
-#### b. Reliability<br>
-Data can be easily saved in the database, and also it can be editable with editing history.
-#### c. Performance<br>
-Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
-#### d. Supportability<br>
-This website will only support and run in the following conditions: accessing the company's private server.
-#### e. Implementation
-#### f. Interface
-#### g. Packaging
-#### h. Legal<br>
-Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
+* Usability - Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
+* Reliability - Data can be easily saved in the database, and also it can be editable with editing history.
+* Performance - Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
+* Supportability - This website will only support and run in the following conditions: accessing the company's private server.
+* Implementation
+* Interface
+* Packaging
+* Legal - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### iv. System models<br>
 #### a. Scenarios<br>
