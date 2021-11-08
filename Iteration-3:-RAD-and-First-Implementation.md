@@ -59,3 +59,7 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 ![graph-page](https://i.gyazo.com/723862f2cbd049c84fbd94a85a17a3a7.png)
 
 ## 4. Glossary
+<ins>**Senior Engineer**</ins> - User who can manage or edit data history from the database.<br>
+<ins>**Work Order**</ins> - The number assigned to a specific job or order placed by the customer.<br>
+<ins>**Stages**</ins> - A point during the process of production. There are five stages to LED production. Smart mount technology, soldering, lens and injection molding, packaging, taping.<br>
+<ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.
