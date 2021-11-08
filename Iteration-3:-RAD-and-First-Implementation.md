@@ -48,7 +48,8 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 
 ### iv. System models<br>
 #### Scenarios
-#### Use case model
+#### Use case model<br>
+![Use Case Diagram](https://i.gyazo.com/5d349a583e6780b7416224a1da571519.png)
 #### Object model
 #### Dynamic model
 #### User interface<br>
