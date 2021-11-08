@@ -9,8 +9,8 @@ blank<br>
 
 ### iii. Objectives and success criteria of the project<br>
 The website will be fully functional and linked correctly to the rebuilt database.
-The project will complete its purpose by increasing productivity of the entire jobsite by offering the Senior Engineer accurate, reliable reports on the various metrics of the business. We will also provide an easier method of building the database for long lasting service and ease of updating any sections of it. 
-This project will also be considered a success if the team leaders can easily input their daily metrics into the system, and it be accurately recorded into the database. 
+The project will complete its purpose by increasing the productivity of the entire job site by offering the Senior Engineer accurate, reliable reports on the various metrics of the business. We will also provide an easier method of building the database for long-lasting service and ease of updating any sections of it. 
+This project will also be considered a success if the team leaders can easily input their daily metrics into the system, and be accurately recorded into the database. 
 
 ### iv. Definitions, acronyms, and abbreviations<br>
 <ins>SMT</ins> - Smart Mount Technology<br>
@@ -20,6 +20,7 @@ This project will also be considered a success if the team leaders can easily in
 <ins>Unit</ins> - Used to represent the amount of LED lights produced.<br>
 
 ### v. Overview<br>
+Principal LED wants a web application that can keep track of employee and stage productivity, and generate reports that are used to track costs and unit production. Allows them to set production goals and helps determine where they need to improve. The web application should not connect to the internet and should have a database to store all order information. 
 
 ## 2. Current system<br>
 ### i. Overview<br>
