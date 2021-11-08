@@ -51,6 +51,7 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 #### Use case model<br>
 ![Use Case Diagram](https://i.gyazo.com/5d349a583e6780b7416224a1da571519.png)
 #### Object model
+![class diagram](https://i.gyazo.com/ec058e0c730083faffe546a686f8b757.png)
 #### Dynamic model
 #### User interface<br>
 ![wo-table](https://i.gyazo.com/05334f2af6d6d9fa0cb8540ad5ec60da.png)
