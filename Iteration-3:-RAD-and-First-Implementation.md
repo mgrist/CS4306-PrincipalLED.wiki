@@ -48,4 +48,4 @@ Our program is specifically aimed at the PLED company. All the data we collect w
 #### e. User interface<br>
 navigational paths and screen mock-ups
 
-## 5. Glossary
+## 4. Glossary
