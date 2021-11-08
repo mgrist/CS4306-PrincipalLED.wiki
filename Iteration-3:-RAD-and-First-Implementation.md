@@ -5,7 +5,7 @@
 This website is for Principal LED who is a company that manufactures LED lights. They need a web application that keeps track of work orders, employee and stage productivity, and produces company data reports. For each work order, the app will need to keep track of the number of units completed, the defects encountered, the current stage of the process, and the operator's name responsible for completing units or defects. They will then use the data from the work orders to produce daily, weekly, and monthly reports to determine which employees or stages need to produce more and where their shortcomings occur. This will allow them to set production goals and provide them an estimate of how much they lost to defective equipment.<br> 
 
 ### ii. Scope of the system<br>
-blank<br>
+<br>The website which gathers work data input from the company's engineers is shown overall results. To analyze this visual data, the user can expect the company's productivity and workers' improvement. The server can be accessed at a specific IP address. It can manage to change if someone made a mistake in previous and it can track of the products' stages with workers so that senior engineer can see overview.
 
 ### iii. Objectives and success criteria of the project<br>
 * The website will be fully functional and linked correctly to the rebuilt database.
