@@ -34,20 +34,19 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 ### ii. Functional requirements<br>
 
 ### iii. Non-functional requirements<br>
-* Usability - Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
-* Reliability - Data can be easily saved in the database, and also it can be editable with editing history.
-* Performance - Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
-* Supportability - This website will only support and run in the following conditions: accessing the company's private server.
-* Implementation
-* Interface
-* Legal - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
+* **Usability** - Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
+* **Reliability** - Data can be easily saved in the database, and also it can be editable with editing history.
+* **Performance** - Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
+* **Supportability** - This website will only support and run in the following conditions: accessing the company's private server.
+* **Implementation**
+* **Interface**
+* **Legal** - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### iv. System models<br>
-#### a. Scenarios<br>
-#### b. Use case model
-#### c. Object model
-#### d. Dynamic model
-#### e. User interface<br>
-navigational paths and screen mock-ups
+* **Scenarios**
+* **Use case model**
+* **Object model**
+* **Dynamic model**
+* **User interface** - navigational paths and screen mock-ups
 
 ## 4. Glossary
