@@ -31,9 +31,12 @@ Principal LED currently has a digital recording system for employers and process
 ### ii. Functional requirements<br>
 
 ### iii. Non-functional requirements<br>
-#### a. Usability
-#### b. Reliability
-#### c. Performance
+#### a. Usability<br>
+Engineers are able to record their previous work and receive reports with graphic indicators so that the website allows them to pursue better productivity
+#### b. Reliability<br>
+Data can be easily saved in the database, and also it can be editable with editing history.
+#### c. Performance<br>
+Since the website takes care of the specific contents that the company needs, it will be intended to be performed immediately unless the user collects long dates.
 #### d. Supportability<br>
 This website will only support and run in the following conditions: accessing the company's private server.
 #### e. Implementation
