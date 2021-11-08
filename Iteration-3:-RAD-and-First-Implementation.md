@@ -16,8 +16,8 @@ The website which gathers work data input from the company's engineers is shown 
 <ins>SMT</ins> - Smart Mount Technology<br>
 <ins>RS</ins> - Robotic Soldering<br>
 <ins>LIM</ins> - Lense and Injection Molding <br>
-<ins>Defect</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
-<ins>Unit</ins> - Used to represent the amount of LED lights produced.<br>
+<ins>UI</ins> - User Interface <br>
+
 
 ### v. Overview<br>
 Principal LED wants a web application that can keep track of employee and stage productivity, and generate reports that are used to track costs and unit production. Allows them to set production goals and helps determine where they need to improve. The web application should not connect to the internet and should have a database to store all order information. 
@@ -30,6 +30,7 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 
 ## 3. Proposed system
 ### i. Overview<br>
+The goal for the proposed system is to keep a similar look with an improved feel. The application should look relatively the same but should be easier to use at the same time. The work orders page and many of the form fill-out pages could use a facelift and the database on the backend will be restructured. Our new system will also be using the MERN stack instead of the LAMP stack for more access to useful libraries. The new system will allow for generating reports on the spot and will increase the usability of the web application in general. We aim to make this application easier to use for increased productivity.
 
 ### ii. Functional requirements<br>
 * Senior Engineer will be able to pull accurate graphs of the individual sections, products, and work orders for the date range(s) they choose. 
@@ -63,3 +64,5 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 <ins>**Work Order**</ins> - The number assigned to a specific job or order placed by the customer.<br>
 <ins>**Stages**</ins> - A point during the process of production. There are five stages to LED production. Smart mount technology, soldering, lens and injection molding, packaging, taping.<br>
 <ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.
+<ins>**Defect**</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
+<ins>**Unit**</ins> - Used to represent the amount of LED lights produced.<br>
