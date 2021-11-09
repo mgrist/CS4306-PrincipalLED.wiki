@@ -63,6 +63,6 @@ The goal for the proposed system is to keep a similar look with an improved feel
 <ins>**Senior Engineer**</ins> - User who can manage or edit data history from the database.<br>
 <ins>**Work Order**</ins> - The number assigned to a specific job or order placed by the customer.<br>
 <ins>**Stages**</ins> - A point during the process of production. There are five stages to LED production. Smart mount technology, soldering, lens and injection molding, packaging, taping.<br>
-<ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.
+<ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.<br>
 <ins>**Defect**</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
 <ins>**Unit**</ins> - Used to represent the amount of LED lights produced.<br>
