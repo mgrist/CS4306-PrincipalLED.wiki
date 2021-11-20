@@ -1,8 +1,8 @@
 # Introduction
-1. Purpose of the system
-2. Design goals
-3. Definitions, acronyms, and abbreviations
-4. References
+i. Purpose of the system
+ii. Design goals
+iii. Definitions, acronyms, and abbreviations
+iV. References
 5. Overview
 
 # Current software architecture
