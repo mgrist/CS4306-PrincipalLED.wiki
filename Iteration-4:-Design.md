@@ -34,7 +34,7 @@ A UML Deployment Diagram to depict what software components are deployed on what
 
 iv. Persistent data management<br>
 Updated Database Model<br>
-![class-diagram](https://i.gyazo.com/b85e856a5beb06242ac916f779781bc1.png)
+![class-diagram](https://i.gyazo.com/63d26a9d68ed9b560f341db9c7affa68.png)
 
 v. Access control and security<br>
 
