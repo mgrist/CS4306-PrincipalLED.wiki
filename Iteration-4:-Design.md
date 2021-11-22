@@ -46,7 +46,7 @@ Principal LED specifically requested that there should be no user authentication
 
 ### Boundary conditions
 
-List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+Information is saved in the database after each uses.
 
 # Subsystem services
 
