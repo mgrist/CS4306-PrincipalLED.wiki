@@ -21,7 +21,11 @@ Principal LED currently has a digital recording system for employers and process
 
 As it was mentioned earlier, part of the system is web-based and part of it is excel based. The website sends the data to excel to be used for producing useful graphs and charts. However, getting rid of the need for Excel will make generating these reports that are used daily much easier and will not require the knowledge to use Excel. So, the goal is to make the current system into a complete cycle application. We already have most of the website structure laid out, with the backend and database set up. Currently, we are implementing the API requests to input data from the MongoDB database into the tables and graphs.
 # Proposed software architecture
-### Overview
+### Overview<br>
+
+The goal for the proposed system is to keep a similar look with an improved feel. The application should look relatively the same but should be easier to use at the same time. The work orders page and many of the form fill-out pages could use a facelift and the database on the backend will be restructured. Our new system will also be using the MERN stack instead of the LAMP stack for more access to useful libraries. The new system will allow for generating reports on the spot and will increase the usability of the web application in general. 
+
+All of the data manipulation that was once managed through excel will now be managed through the website. Therefore, this input and manipulation should be easy to do while still being quick and looking simple. We aim to make this application easier to use for increased productivity. The Senior Engineer usually stops working 30 - 45 minutes before the end of the day just to input all the data and print graphs/charts. This website should remove this tedious and time-consuming work for better results in production.
 
 ### Subsystem decomposition
 
