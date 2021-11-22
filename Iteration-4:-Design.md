@@ -55,3 +55,4 @@ UML Class Diagram for each subsystem in 3.ii
 # Appendix. Project Plan
 
 Reference
+[PDF file from PLED](https://drive.google.com/file/d/1HY1znkLrxLgh2QcpgrZo-nw7r-3qzj_v/view?usp=sharing)
