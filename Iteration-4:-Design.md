@@ -29,9 +29,9 @@ iii. Hardware/software mapping
 A UML Deployment Diagram to depict what software components are deployed on what kind of hardware components.
 
 
-iv. Persistent data management
-
-A database model such as Entity-Relationship Diagram (video) or a NoSQL data model.
+iv. Persistent data management<br>
+Updated Database Model<br>
+![class-diagram](https://i.gyazo.com/515f5fff468890b7d57b180bee4f154e.png)
 
 v. Access control and security
 
