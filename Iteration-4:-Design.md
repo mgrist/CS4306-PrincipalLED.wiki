@@ -5,7 +5,11 @@ This website is for Principal LED who is a company that manufactures LED lights.
 
 ii. Design goals
 
-iii. Definitions, acronyms, and abbreviations
+iii. Definitions, acronyms, and abbreviations <br>
+<ins>SMT</ins> - Smart Mount Technology<br>
+<ins>RS</ins> - Robotic Soldering<br>
+<ins>LIM</ins> - Lense and Injection Molding <br>
+<ins>UI</ins> - User Interface <br>
 
 v. Overview
 
