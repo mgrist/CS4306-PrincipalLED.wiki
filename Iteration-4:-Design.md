@@ -11,6 +11,8 @@ iV. References
 
 v. Overview
 
+Principal LED wants a web application that can keep track of employee and stage productivity, and generate reports that are used to track costs and unit production. Allows them to set production goals and helps determine where they need to improve. The web application should not connect to the internet and should have a database to store all order information. 
+
 # Current software architecture
 Explain the existing system (if you do not have, skip).
 # Proposed software architecture
