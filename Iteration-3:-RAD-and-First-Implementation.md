@@ -52,7 +52,7 @@ The goal for the proposed system is to keep a similar look with an improved feel
 #### Use case model<br>
 ![Use Case Diagram](https://i.gyazo.com/f3f895df7c8228a0c5b73922fb8cfeaa.png)
 #### Object model
-![class diagram](https://i.gyazo.com/ec058e0c730083faffe546a686f8b757.png)
+![class diagram](https://i.gyazo.com/10785d46c0431b7ae328aa628c737d43.png)
 #### Dynamic model
 #### User interface<br>
 ![wo-table](https://i.gyazo.com/05334f2af6d6d9fa0cb8540ad5ec60da.png)
