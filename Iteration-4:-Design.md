@@ -15,11 +15,12 @@ This website is for Principal LED who is a company that manufactures LED lights.
 - The home page table should be convenient for looking at the current status of each work order, showing the completed and defective units for each stage of the work order. 
 
 ### Definitions, acronyms, and abbreviations <br>
-<ins>SMT</ins> - Smart Mount Technology<br>
-<ins>RS</ins> - Robotic Soldering<br>
-<ins>LIM</ins> - Lense and Injection Molding <br>
-<ins>UI</ins> - User Interface <br>
 <ins>FIFO</ins> - First In First Out<br>
+<ins>FPY</ins> - First Pass YieldOut<br>
+<ins>LIM</ins> - Lense and Injection Molding <br>
+<ins>RS</ins> - Robotic Soldering<br>
+<ins>SMT</ins> - Smart Mount Technology<br>
+<ins>UI</ins> - User Interface <br>
 
 ### Overview
 
@@ -67,13 +68,14 @@ There will be no synchronization or concurrency issues, as only three computers 
 UML Class Diagram for each subsystem in 3.ii
 
 ### Glossary<br>
+<ins>**API Request**</ins> - A request allows you to retrieve data from a data source, or to send data. Most common API requests are GET, POST, and DELETE.<br>
+<ins>**First Pass Yield**</ins> - the number of units that come out of a process divided by the number of units going into that process over a specific period of time. This correlates with the effectiveness of a process and the elimination of waste from that process.<br>
 <ins>**Senior Engineer**</ins> - User who can manage or edit data history from the database.<br>
 <ins>**Work Order**</ins> - The number assigned to a specific job or order placed by the customer.<br>
 <ins>**Stages**</ins> - A point during the process of production. There are five stages to LED production. Smart mount technology, soldering, lens and injection molding, packaging, taping.<br>
 <ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.<br>
 <ins>**Defect**</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
 <ins>**Unit**</ins> - Used to represent the amount of LED lights produced.<br>
-<ins>**API Request**</ins> - A request allows you to retrieve data from a data source, or to send data. Most common API requests are GET, POST, and DELETE.<br>
 
 # Appendix. Project Plan
 
