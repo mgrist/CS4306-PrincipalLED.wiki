@@ -10,6 +10,7 @@ This website is for Principal LED who is a company that manufactures LED lights.
 <ins>RS</ins> - Robotic Soldering<br>
 <ins>LIM</ins> - Lense and Injection Molding <br>
 <ins>UI</ins> - User Interface <br>
+<ins>FIFO</ins> - First In First Out<br>
 
 ### Overview
 
@@ -46,7 +47,7 @@ Principal LED specifically requested that there should be no user authentication
 
 ### Boundary conditions
 
-Information is saved in the database after each uses.
+There will be no synchronization or concurrency issues, as only three computers will be accessing the website on the shop floor. On the back-end, the server handles the API requests asynchronously with a FIFO method. Information is saved, retrieved, or modified in the database after each call.
 
 # Subsystem services
 
@@ -59,6 +60,7 @@ UML Class Diagram for each subsystem in 3.ii
 <ins>**MongoDB**</ins> - The non-relational database that is implemented, uses a JSON format for storage.<br>
 <ins>**Defect**</ins> - Refers to a damaged or faulty piece of equipment required for production, such as a bent circuit board or cracked lens.<br>
 <ins>**Unit**</ins> - Used to represent the amount of LED lights produced.<br>
+<ins>**API Request**</ins> - A request allows you to retrieve data from a data source, or to send data. Most common API requests are GET, POST, and DELETE.<br>
 
 # Appendix. Project Plan
 
