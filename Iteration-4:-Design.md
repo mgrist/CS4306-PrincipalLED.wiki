@@ -43,11 +43,11 @@ Principal LED specifically requested that there should be no user authentication
 
 ### Global software control
 
-
+There will be no synchronization or concurrency issues, as only three computers will be accessing the website on the shop floor. On the back-end, the server handles the API requests asynchronously with a FIFO method. Information is saved, retrieved, or modified in the database after each call.
 
 ### Boundary conditions
 
-There will be no synchronization or concurrency issues, as only three computers will be accessing the website on the shop floor. On the back-end, the server handles the API requests asynchronously with a FIFO method. Information is saved, retrieved, or modified in the database after each call.
+
 
 # Subsystem services
 
