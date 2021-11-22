@@ -1,17 +1,17 @@
 # Introduction
-i. Purpose of the system
+### Purpose of the system
 
 This website is for Principal LED who is a company that manufactures LED lights. They need a web application that keeps track of work orders, employee and stage productivity, and produces company data reports. For each work order, the app will need to keep track of the number of units completed, the defects encountered, the current stage of the process, and the operator's name responsible for completing units or defects. They will then use the data from the work orders to produce daily, weekly, and monthly reports to determine which employees or stages need to produce more and where their shortcomings occur. This will allow them to set production goals and provide them an estimate of how much they lost to defective equipment.
 
-ii. Design goals
+### Design goals<br>
 
-iii. Definitions, acronyms, and abbreviations <br>
+### Definitions, acronyms, and abbreviations <br>
 <ins>SMT</ins> - Smart Mount Technology<br>
 <ins>RS</ins> - Robotic Soldering<br>
 <ins>LIM</ins> - Lense and Injection Molding <br>
 <ins>UI</ins> - User Interface <br>
 
-v. Overview
+### Overview
 
 Principal LED wants a web application that can keep track of employee and stage productivity, and generate reports that are used to track costs and unit production. Allows them to set production goals and helps determine where they need to improve. The web application should not connect to the internet and should have a database to store all order information. 
 
@@ -20,32 +20,32 @@ Principal LED currently has a digital recording system for employers and process
 
 As it was mentioned earlier, part of the system is web-based and part of it is excel based. The website sends the data to excel to be used for producing useful graphs and charts. However, getting rid of the need for Excel will make generating these reports that are used daily much easier and will not require the knowledge to use Excel. So, the goal is to make the current system into a complete cycle application. We already have most of the website structure laid out, with the backend and database set up. Currently, we are implementing the API requests to input data from the MongoDB database into the tables and graphs.
 # Proposed software architecture
-i. Overview
+### Overview
 
-ii. Subsystem decomposition
+### Subsystem decomposition
 
 ![image](https://user-images.githubusercontent.com/41910139/142797164-65b4a9ac-f7b8-4ae6-af1a-70b71a53c381.png)
 
 
-iii. Hardware/software mapping
+### Hardware/software mapping
 
 A UML Deployment Diagram to depict what software components are deployed on what kind of hardware components.
 
 
-iv. Persistent data management<br>
+### Persistent data management<br>
 Updated Database Model<br>
 ![class-diagram](https://i.gyazo.com/63d26a9d68ed9b560f341db9c7affa68.png)
 
-v. Access control and security<br>
+### Access control and security<br>
 
 Principal LED specifically requested that there should be no user authentication or access control. Technically, everyone has administrator rights to execute whatever commands they want on the web application. However, the Senior Engineer will be the only person that generates the data reports (refer to iteration 3 use-case diagram).
 
-vi. Global software control
+### Global software control
 
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 
 
-vii. Boundary conditions
+### Boundary conditions
 
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 
@@ -53,9 +53,9 @@ List and describe the boundary conditions: startup, shutdown, and error behavior
 
 UML Class Diagram for each subsystem in 3.ii
 
-* Glossary
+### Glossary
 
 # Appendix. Project Plan
 
-Reference
+### Reference
 [PDF file from PLED](https://drive.google.com/file/d/1HY1znkLrxLgh2QcpgrZo-nw7r-3qzj_v/view?usp=sharing)
