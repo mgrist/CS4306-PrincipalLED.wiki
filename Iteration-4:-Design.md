@@ -36,9 +36,9 @@ iv. Persistent data management<br>
 Updated Database Model<br>
 ![class-diagram](https://i.gyazo.com/b85e856a5beb06242ac916f779781bc1.png)
 
-v. Access control and security
+v. Access control and security<br>
 
-Access matrix, which users access which parts of the software.
+Principal LED specifically requested that there should be no user authentication or access control. Technically, everyone has administrator rights to execute whatever commands they want on the web application. However, the Senior Engineer will be the only person that generates the data reports (refer to iteration 3 use-case diagram).
 
 vi. Global software control
 
