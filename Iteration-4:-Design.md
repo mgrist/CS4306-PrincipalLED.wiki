@@ -23,7 +23,7 @@ As it was mentioned earlier, part of the system is web-based and part of it is e
 i. Overview
 
 ii. Subsystem decomposition
-(https://user-images.githubusercontent.com/41910139/142797164-65b4a9ac-f7b8-4ae6-af1a-70b71a53c381.png)
+
 
 
 
