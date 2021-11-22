@@ -24,7 +24,7 @@ i. Overview
 
 ii. Subsystem decomposition
 
-
+![image](https://user-images.githubusercontent.com/41910139/142797164-65b4a9ac-f7b8-4ae6-af1a-70b71a53c381.png)
 
 
 iii. Hardware/software mapping
