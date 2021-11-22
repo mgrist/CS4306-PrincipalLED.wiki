@@ -61,7 +61,7 @@ There will be no synchronization or concurrency issues, as only three computers 
 
 ### Boundary conditions
 
-
+There is no system error or boundary conditions. The senior Engineer will be in charge of managing all of the functions.
 
 # Subsystem services
 
