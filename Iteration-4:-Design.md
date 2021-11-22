@@ -42,7 +42,6 @@ Principal LED specifically requested that there should be no user authentication
 
 ### Global software control
 
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 
 
 ### Boundary conditions
