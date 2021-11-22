@@ -50,7 +50,7 @@ The goal for the proposed system is to keep a similar look with an improved feel
 ### iv. System models<br>
 #### Scenarios
 #### Use case model<br>
-![Use Case Diagram](https://i.gyazo.com/5d349a583e6780b7416224a1da571519.png)
+![Use Case Diagram](https://i.gyazo.com/f3f895df7c8228a0c5b73922fb8cfeaa.png)
 #### Object model
 ![class diagram](https://i.gyazo.com/ec058e0c730083faffe546a686f8b757.png)
 #### Dynamic model
