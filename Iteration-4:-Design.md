@@ -34,7 +34,7 @@ All of the data manipulation that was once managed through excel will now be man
 
 ### Hardware/software mapping
 
-A UML Deployment Diagram to depict what software components are deployed on what kind of hardware components.
+![1](https://user-images.githubusercontent.com/41910139/142804708-fe5e0af0-03bb-404c-be6b-aa5493472c9b.png)
 
 
 ### Persistent data management<br>
