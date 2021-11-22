@@ -49,7 +49,7 @@ All of the data manipulation that was once managed through excel will now be man
 
 ### Persistent data management<br>
 Updated Database Model<br>
-![class-diagram](https://i.gyazo.com/915844bee9cfa3bdb7d9bdcf222aa1d6.png)
+![Class-Diagram](https://user-images.githubusercontent.com/73457813/142807404-79aadfb5-4f51-4320-86d6-f9d1bcac5657.png)
 
 ### Access control and security<br>
 
