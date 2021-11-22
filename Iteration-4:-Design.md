@@ -4,6 +4,15 @@
 This website is for Principal LED who is a company that manufactures LED lights. They need a web application that keeps track of work orders, employee and stage productivity, and produces company data reports. For each work order, the app will need to keep track of the number of units completed, the defects encountered, the current stage of the process, and the operator's name responsible for completing units or defects. They will then use the data from the work orders to produce daily, weekly, and monthly reports to determine which employees or stages need to produce more and where their shortcomings occur. This will allow them to set production goals and provide them an estimate of how much they lost to defective equipment.
 
 ### Design goals<br>
+- The user should be able to navigate and use the website without any training. Therefore, the website should be simple, easy to use, and easy to navigate.
+- The stage leads should be able to all enter daily completions at the same time without any synchronization issues.
+- For each stage and operator, a record of the quantity completed, defects, and defect quantities should be kept that correspond to a specific work order.
+- The website should keep track of the operator's efficiencies, determining if they are hitting their daily goals of production or not. 
+- The Senior Engineer should be able to easily generate graphs for daily quantity produced, operator efficiency, FPY, and work order statuses. 
+- The website shall allow the Senior Engineer to manipulate the production goals and sort the employee efficiency table as desired. 
+- The website shall calculate the costs of materials that were wasted from defects and display a table to show the most wasted products.
+- A user shall be able to add new products, work orders, operators, completions, and defects as needed. 
+- The home page table should be convenient for looking at the current status of each work order, showing the completed and defective units for each stage of the work order. 
 
 ### Definitions, acronyms, and abbreviations <br>
 <ins>SMT</ins> - Smart Mount Technology<br>
