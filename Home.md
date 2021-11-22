@@ -11,7 +11,6 @@ This is a web application for the Principal LED (LED light manufacturing) compan
 ### Team Members
 - Matthew Grist - https://github.com/mgrist
 - Khalil Brown - https://github.com/Khalil-Brown
-- Jamar Washington - https://github.com/JWashington15
 - ByeongJun Park - https://github.com/JulyJun
 - Junseok Oh - https://github.com/HungryGiant
 ### User Manual
