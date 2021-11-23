@@ -16,7 +16,7 @@ This website is for Principal LED who is a company that manufactures LED lights.
 
 ### Definitions, acronyms, and abbreviations <br>
 <ins>FIFO</ins> - First In First Out<br>
-<ins>FPY</ins> - First Pass YieldOut<br>
+<ins>FPY</ins> - First Pass Yield<br>
 <ins>LIM</ins> - Lense and Injection Molding <br>
 <ins>RS</ins> - Robotic Soldering<br>
 <ins>SMT</ins> - Smart Mount Technology<br>
