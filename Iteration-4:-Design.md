@@ -41,6 +41,7 @@ All of the data manipulation that was once managed through excel will now be man
 
 ![SubSystem](https://user-images.githubusercontent.com/73457813/143157111-4839fec5-dcd0-4fab-8709-3177b9ce26b8.png)
 
+![Class-Diagram](https://user-images.githubusercontent.com/73457813/142808128-4b98615f-d511-4d5c-9909-4a7d57f5dd3f.png)
 
 ### Hardware/software mapping
 
@@ -66,7 +67,7 @@ There is no system error or boundary conditions. The senior Engineer will be in 
 
 # Subsystem services
 
-![Class-Diagram](https://user-images.githubusercontent.com/73457813/142808128-4b98615f-d511-4d5c-9909-4a7d57f5dd3f.png)
+
 
 ### Glossary<br>
 <ins>**API Request**</ins> - A request allows you to retrieve data from a data source, or to send data. Most common API requests are GET, POST, and DELETE.<br>
