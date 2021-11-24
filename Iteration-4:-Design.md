@@ -39,7 +39,7 @@ All of the data manipulation that was once managed through excel will now be man
 
 ### Subsystem decomposition
 
-![image](https://user-images.githubusercontent.com/41910139/142797164-65b4a9ac-f7b8-4ae6-af1a-70b71a53c381.png)
+![SubSystem](https://user-images.githubusercontent.com/73457813/143157111-4839fec5-dcd0-4fab-8709-3177b9ce26b8.png)
 
 
 ### Hardware/software mapping
