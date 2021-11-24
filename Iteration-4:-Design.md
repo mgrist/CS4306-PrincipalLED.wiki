@@ -80,5 +80,7 @@ There is no system error or boundary conditions. The senior Engineer will be in 
 
 # Appendix. Project Plan
 
+![timeline](https://user-images.githubusercontent.com/41910139/143152775-e0a3ff3d-aaf7-4b59-b447-8d52f6344f68.png)
+
 ### Reference
 [Requirements document from PLED](https://drive.google.com/file/d/1HY1znkLrxLgh2QcpgrZo-nw7r-3qzj_v/view?usp=sharing)
