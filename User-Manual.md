@@ -1,4 +1,4 @@
-# User Manual
+## Development Environment
 This web application was developed and tested using the Ubuntu Server 20.04.3 LTS (ARM64) operating system. 32 bit systems may run into issues when installing or running some of the packages below.
 
 ## Needed Software Packages
@@ -26,7 +26,7 @@ sudo apt install npm
 #show all versions of Node already installed
 nvm list
 
-#show all available versions of Node than can be installed
+#show all available versions of Node that can be installed
 nvm list-remote
 
 #switch Node versions
