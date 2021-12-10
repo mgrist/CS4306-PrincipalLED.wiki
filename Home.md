@@ -16,4 +16,4 @@ This is a web application for the Principal LED (LED light manufacturing) compan
 - Ryan Morris - https://github.com/RayCaelin
 ### User Manual
 - Click [here](https://github.com/mgrist/CS4306-PrincipalLED/wiki/User-Manual) to view the user manual.
-### ([Project Presentation Slides](https://github.com/mgrist/CS4306-PrincipalLED/files/7694927/PLED.pdf))
+### [Project Presentation Slides](https://github.com/mgrist/CS4306-PrincipalLED/files/7694927/PLED.pdf)
