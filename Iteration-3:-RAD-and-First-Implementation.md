@@ -48,7 +48,7 @@ The goal for the proposed system is to keep a similar look with an improved feel
 * **Legal** - Our program is specifically aimed at the PLED company. All the data we collect will use for the company goods however there will not be included personal information or deviating from the purpose of the company directional.
 
 ### iv. System models<br>
-#### Scenarios
+
 #### Use case model<br>
 ![Use Case Diagram](https://i.gyazo.com/f3f895df7c8228a0c5b73922fb8cfeaa.png)
 #### Object model
