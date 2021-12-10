@@ -1,6 +1,11 @@
 ## Development Environment
 This web application was developed and tested using the Ubuntu Server 20.04.3 LTS (ARM64) operating system. 32 bit systems may run into issues when installing or running some of the packages below.
 
+## Using the Software
+* The landing page of the website displays a table that lists all the work orders and their details, such as completions and defects. From this home page, you can add more completions and defects to the table by clicking the plus button and filling out the form.
+* The report tab at the top of the page will lead to a page to generate daily/weekly/monthly reports. Select the products, time frame, and stages that you want to be included in the report and press view. This will generate all of the charts and graphs for the stages that were selected.
+* Under the settings tab, there are five different pages listed. Each of these displays a chart with the corresponding data, and a plus button to add new entries. Ex: products shows all of the available products to be chosen from. To add a new product to the inventory, you can click the plus button and fill out the form. 
+
 ## Needed Software Packages
 To run this application after cloning the repository, you will need to install Node.js and npm (Node Package Manager).<br>
 ### Node.js & NPM Install
